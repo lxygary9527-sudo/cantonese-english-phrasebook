@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+cards.tsv
+.DS_Store

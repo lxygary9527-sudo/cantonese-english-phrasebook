@@ -1,0 +1,514 @@
+[
+  {
+    "id": "coffee-shop-001",
+    "category": "coffee-shop",
+    "english": "Can I get a latte, please?",
+    "cantonese": "唔该，一杯拿铁。",
+    "mandarin": "请给我一杯拿铁。",
+    "note": "点单最常用句式：Can I get ... please?"
+  },
+  {
+    "id": "coffee-shop-002",
+    "category": "coffee-shop",
+    "english": "For here or to go?",
+    "cantonese": "喺度饮定外卖？",
+    "mandarin": "在这里喝还是带走？",
+    "note": "店员常问，答 For here / To go。"
+  },
+  {
+    "id": "coffee-shop-003",
+    "category": "coffee-shop",
+    "english": "Less sugar, please.",
+    "cantonese": "唔该，少甜。",
+    "mandarin": "请少放糖。",
+    "note": "less = 少一点；no sugar = 不要糖。"
+  },
+  {
+    "id": "coffee-shop-004",
+    "category": "coffee-shop",
+    "english": "Can I pay by card?",
+    "cantonese": "可唔可以碌卡？",
+    "mandarin": "可以刷卡吗？",
+    "note": "pay by card 刷卡；pay in cash 现金。"
+  },
+  {
+    "id": "coffee-shop-005",
+    "category": "coffee-shop",
+    "english": "Is there Wi-Fi here?",
+    "cantonese": "呢度有冇 Wi-Fi？",
+    "mandarin": "这里有 Wi-Fi 吗？",
+    "note": "问设施用 Is there ... here?"
+  },
+  {
+    "id": "coffee-shop-006",
+    "category": "coffee-shop",
+    "english": "Can I sit here?",
+    "cantonese": "我可唔可以坐呢度？",
+    "mandarin": "我可以坐这里吗？",
+    "note": "拼桌、占座都用这句。"
+  },
+  {
+    "id": "coffee-shop-007",
+    "category": "coffee-shop",
+    "english": "Excuse me, where is the restroom?",
+    "cantonese": "唔好意思，洗手间喺边？",
+    "mandarin": "不好意思，洗手间在哪里？",
+    "note": "restroom 是礼貌说法。"
+  },
+  {
+    "id": "coffee-shop-008",
+    "category": "coffee-shop",
+    "english": "Let's catch up this weekend.",
+    "cantonese": "今个周末聚下啦。",
+    "mandarin": "这周末聚一下吧。",
+    "note": "catch up = 叙旧、聊近况。"
+  },
+  {
+    "id": "transport-001",
+    "category": "transport",
+    "english": "Which platform does the train leave from?",
+    "cantonese": "架车喺边个月台开？",
+    "mandarin": "火车从哪个站台出发？",
+    "note": "platform = 站台/月台。"
+  },
+  {
+    "id": "transport-002",
+    "category": "transport",
+    "english": "Does this bus go to Central?",
+    "cantonese": "呢架巴士去唔去中环？",
+    "mandarin": "这辆巴士去中环吗？",
+    "note": "Does this bus go to ...? 问路线。"
+  },
+  {
+    "id": "transport-003",
+    "category": "transport",
+    "english": "Please stop here.",
+    "cantonese": "唔该，呢度停。",
+    "mandarin": "请在这里停。",
+    "note": "打车下车时用。"
+  },
+  {
+    "id": "transport-004",
+    "category": "transport",
+    "english": "How long does it take?",
+    "cantonese": "要几耐？",
+    "mandarin": "要多久？",
+    "note": "问时间、路程都通用。"
+  },
+  {
+    "id": "transport-005",
+    "category": "transport",
+    "english": "I need to transfer at the next station.",
+    "cantonese": "我要喺下一站转车。",
+    "mandarin": "我要在下一站换乘。",
+    "note": "transfer = 换乘。"
+  },
+  {
+    "id": "transport-006",
+    "category": "transport",
+    "english": "Is this seat taken?",
+    "cantonese": "呢个位有冇人坐？",
+    "mandarin": "这个座位有人吗？",
+    "note": "taken = 已被占。"
+  },
+  {
+    "id": "transport-007",
+    "category": "transport",
+    "english": "Can you take me to the airport?",
+    "cantonese": "可唔可以车我去机场？",
+    "mandarin": "可以送我去机场吗？",
+    "note": "take me to ... 带我去……"
+  },
+  {
+    "id": "transport-008",
+    "category": "transport",
+    "english": "Traffic is terrible today.",
+    "cantonese": "今日塞车好严重。",
+    "mandarin": "今天堵车很严重。",
+    "note": "traffic jam = 堵车。"
+  },
+  {
+    "id": "hotel-001",
+    "category": "hotel",
+    "english": "I have a reservation under the name Chan.",
+    "cantonese": "我用陈生个名订咗房。",
+    "mandarin": "我用陈先生的名字订了房。",
+    "note": "under the name ... 以……名字预订。"
+  },
+  {
+    "id": "hotel-002",
+    "category": "hotel",
+    "english": "Can I check in early?",
+    "cantonese": "可唔可以早啲入住？",
+    "mandarin": "可以提前入住吗？",
+    "note": "check in 入住；check out 退房。"
+  },
+  {
+    "id": "hotel-003",
+    "category": "hotel",
+    "english": "What time is breakfast?",
+    "cantonese": "早餐几点？",
+    "mandarin": "早餐几点？",
+    "note": "What time is ...? 问时间。"
+  },
+  {
+    "id": "hotel-004",
+    "category": "hotel",
+    "english": "The air conditioning isn't working.",
+    "cantonese": "冷气坏咗。",
+    "mandarin": "空调坏了。",
+    "note": "isn't working = 不工作/坏了。"
+  },
+  {
+    "id": "hotel-005",
+    "category": "hotel",
+    "english": "Can I have an extra towel?",
+    "cantonese": "可唔可以俾多条毛巾我？",
+    "mandarin": "可以多给我一条毛巾吗？",
+    "note": "extra = 额外的。"
+  },
+  {
+    "id": "hotel-006",
+    "category": "hotel",
+    "english": "Could you call a taxi for me?",
+    "cantonese": "可唔可以帮我叫架的士？",
+    "mandarin": "可以帮我叫一辆出租车吗？",
+    "note": "Could you ...? 更礼貌的请求。"
+  },
+  {
+    "id": "hotel-007",
+    "category": "hotel",
+    "english": "I'd like to extend my stay by one night.",
+    "cantonese": "我想住多一晚。",
+    "mandarin": "我想多住一晚。",
+    "note": "extend my stay = 延长住宿。"
+  },
+  {
+    "id": "hotel-008",
+    "category": "hotel",
+    "english": "Can I leave my luggage here?",
+    "cantonese": "我可唔可以寄放行李喺呢度？",
+    "mandarin": "我可以把行李寄放在这里吗？",
+    "note": "leave my luggage = 寄存行李。"
+  },
+  {
+    "id": "airport-001",
+    "category": "airport",
+    "english": "Where is the check-in counter?",
+    "cantonese": "值机柜台喺边？",
+    "mandarin": "值机柜台在哪里？",
+    "note": "check-in counter = 值机柜台。"
+  },
+  {
+    "id": "airport-002",
+    "category": "airport",
+    "english": "I'd like an aisle seat, please.",
+    "cantonese": "唔该，我想要走廊位。",
+    "mandarin": "请给我过道座位。",
+    "note": "aisle seat 过道座；window seat 靠窗座。"
+  },
+  {
+    "id": "airport-003",
+    "category": "airport",
+    "english": "Can I see your passport and boarding pass?",
+    "cantonese": "可唔可以睇下你本护照同登机牌？",
+    "mandarin": "请出示护照和登机牌。",
+    "note": "boarding pass = 登机牌。"
+  },
+  {
+    "id": "airport-004",
+    "category": "airport",
+    "english": "Your flight is delayed by one hour.",
+    "cantonese": "你班机延误一个钟。",
+    "mandarin": "您的航班延误一小时。",
+    "note": "delayed = 延误。"
+  },
+  {
+    "id": "airport-005",
+    "category": "airport",
+    "english": "Where do I pick up my baggage?",
+    "cantonese": "喺边度拎行李？",
+    "mandarin": "在哪里取行李？",
+    "note": "baggage claim = 行李提取处。"
+  },
+  {
+    "id": "airport-006",
+    "category": "airport",
+    "english": "I have nothing to declare.",
+    "cantonese": "我冇嘢要申报。",
+    "mandarin": "我没有要申报的物品。",
+    "note": "过海关常用句。"
+  },
+  {
+    "id": "airport-007",
+    "category": "airport",
+    "english": "Is this the gate for the flight to Bangkok?",
+    "cantonese": "呢度系咪去曼谷班机嘅登机口？",
+    "mandarin": "这是去曼谷航班的登机口吗？",
+    "note": "gate = 登机口。"
+  },
+  {
+    "id": "airport-008",
+    "category": "airport",
+    "english": "My luggage is missing.",
+    "cantonese": "我件行李唔见咗。",
+    "mandarin": "我的行李不见了。",
+    "note": "missing = 不见了；lost and found 失物招领。"
+  },
+  {
+    "id": "shopping-001",
+    "category": "shopping",
+    "english": "How much is this?",
+    "cantonese": "呢个几多钱？",
+    "mandarin": "这个多少钱？",
+    "note": "问价最基本句。"
+  },
+  {
+    "id": "shopping-002",
+    "category": "shopping",
+    "english": "Do you have a smaller size?",
+    "cantonese": "有冇细一码？",
+    "mandarin": "有小一号的吗？",
+    "note": "size = 尺码。"
+  },
+  {
+    "id": "shopping-003",
+    "category": "shopping",
+    "english": "Can I try this on?",
+    "cantonese": "我可唔可以试下？",
+    "mandarin": "我可以试穿吗？",
+    "note": "try on = 试穿。"
+  },
+  {
+    "id": "shopping-004",
+    "category": "shopping",
+    "english": "It's a bit expensive. Any discount?",
+    "cantonese": "有啲贵，有冇折？",
+    "mandarin": "有点贵，有折扣吗？",
+    "note": "a bit = 有一点。"
+  },
+  {
+    "id": "shopping-005",
+    "category": "shopping",
+    "english": "I'll take it.",
+    "cantonese": "我买呢个。",
+    "mandarin": "我买这个。",
+    "note": "决定购买时说。"
+  },
+  {
+    "id": "shopping-006",
+    "category": "shopping",
+    "english": "Can I get a receipt, please?",
+    "cantonese": "唔该俾张单我。",
+    "mandarin": "请给我收据。",
+    "note": "receipt = 收据/小票。"
+  },
+  {
+    "id": "shopping-007",
+    "category": "shopping",
+    "english": "I'm just looking, thanks.",
+    "cantonese": "我睇下咋，唔该。",
+    "mandarin": "我只是看看，谢谢。",
+    "note": "店员招呼时婉拒用。"
+  },
+  {
+    "id": "shopping-008",
+    "category": "shopping",
+    "english": "Where can I find phone chargers?",
+    "cantonese": "边度有电话充电器卖？",
+    "mandarin": "哪里能买到手机充电器？",
+    "note": "Where can I find ...? 找商品。"
+  },
+  {
+    "id": "directions-001",
+    "category": "directions",
+    "english": "Excuse me, how do I get to the station?",
+    "cantonese": "唔好意思，点去车站？",
+    "mandarin": "不好意思，怎么去车站？",
+    "note": "How do I get to ...? 问路核心句。"
+  },
+  {
+    "id": "directions-002",
+    "category": "directions",
+    "english": "Go straight and turn left.",
+    "cantonese": "直行，然后转左。",
+    "mandarin": "直走，然后左转。",
+    "note": "turn left/right 左转/右转。"
+  },
+  {
+    "id": "directions-003",
+    "category": "directions",
+    "english": "It's about a ten-minute walk.",
+    "cantonese": "行过去大约十分钟。",
+    "mandarin": "走过去大约十分钟。",
+    "note": "a ten-minute walk = 步行十分钟。"
+  },
+  {
+    "id": "directions-004",
+    "category": "directions",
+    "english": "Is it far from here?",
+    "cantonese": "离呢度远唔远？",
+    "mandarin": "离这里远吗？",
+    "note": "far from here = 离这里远。"
+  },
+  {
+    "id": "directions-005",
+    "category": "directions",
+    "english": "It's next to the bank.",
+    "cantonese": "喺银行隔篱。",
+    "mandarin": "在银行旁边。",
+    "note": "next to = 在……旁边。"
+  },
+  {
+    "id": "directions-006",
+    "category": "directions",
+    "english": "You can't miss it.",
+    "cantonese": "好易揾到嘅。",
+    "mandarin": "很好找，不会错过。",
+    "note": "指路结尾常用。"
+  },
+  {
+    "id": "directions-007",
+    "category": "directions",
+    "english": "I'm lost. Can you help me?",
+    "cantonese": "我迷路喇，可唔可以帮下我？",
+    "mandarin": "我迷路了，可以帮我吗？",
+    "note": "I'm lost = 我迷路了。"
+  },
+  {
+    "id": "directions-008",
+    "category": "directions",
+    "english": "Which exit should I take?",
+    "cantonese": "我应该行边个出口？",
+    "mandarin": "我应该走哪个出口？",
+    "note": "exit = 出口。"
+  },
+  {
+    "id": "dining-001",
+    "category": "dining",
+    "english": "A table for two, please.",
+    "cantonese": "唔该，两位。",
+    "mandarin": "请给我两人桌。",
+    "note": "A table for ... 几人桌。"
+  },
+  {
+    "id": "dining-002",
+    "category": "dining",
+    "english": "Can I see the menu, please?",
+    "cantonese": "唔该俾个餐牌我睇下。",
+    "mandarin": "请给我看菜单。",
+    "note": "menu = 菜单。"
+  },
+  {
+    "id": "dining-003",
+    "category": "dining",
+    "english": "What do you recommend?",
+    "cantonese": "有咩好介绍？",
+    "mandarin": "有什么推荐？",
+    "note": "recommend = 推荐。"
+  },
+  {
+    "id": "dining-004",
+    "category": "dining",
+    "english": "Not too spicy, please.",
+    "cantonese": "唔该，唔好太辣。",
+    "mandarin": "请不要太辣。",
+    "note": "spicy = 辣。"
+  },
+  {
+    "id": "dining-005",
+    "category": "dining",
+    "english": "I'm allergic to peanuts.",
+    "cantonese": "我对花生过敏。",
+    "mandarin": "我对花生过敏。",
+    "note": "allergic to ... 对……过敏。"
+  },
+  {
+    "id": "dining-006",
+    "category": "dining",
+    "english": "Could we have some more water?",
+    "cantonese": "可唔可以加啲水？",
+    "mandarin": "可以加点水吗？",
+    "note": "some more = 再来一些。"
+  },
+  {
+    "id": "dining-007",
+    "category": "dining",
+    "english": "The bill, please.",
+    "cantonese": "唔该，埋单。",
+    "mandarin": "请结账。",
+    "note": "bill = 账单；美式也说 check。"
+  },
+  {
+    "id": "dining-008",
+    "category": "dining",
+    "english": "Can we split the bill?",
+    "cantonese": "可唔可以分开俾？",
+    "mandarin": "可以分开付吗？",
+    "note": "split the bill = AA 制。"
+  },
+  {
+    "id": "emergencies-001",
+    "category": "emergencies",
+    "english": "I need help.",
+    "cantonese": "我需要帮忙。",
+    "mandarin": "我需要帮助。",
+    "note": "最直接的求助句。"
+  },
+  {
+    "id": "emergencies-002",
+    "category": "emergencies",
+    "english": "Please call an ambulance.",
+    "cantonese": "唔该叫救护车。",
+    "mandarin": "请叫救护车。",
+    "note": "ambulance = 救护车。"
+  },
+  {
+    "id": "emergencies-003",
+    "category": "emergencies",
+    "english": "I don't feel well.",
+    "cantonese": "我唔舒服。",
+    "mandarin": "我不舒服。",
+    "note": "feel well = 身体舒服。"
+  },
+  {
+    "id": "emergencies-004",
+    "category": "emergencies",
+    "english": "I lost my wallet.",
+    "cantonese": "我唔见咗个银包。",
+    "mandarin": "我钱包丢了。",
+    "note": "lost = 丢了。"
+  },
+  {
+    "id": "emergencies-005",
+    "category": "emergencies",
+    "english": "Where is the nearest hospital?",
+    "cantonese": "最近嘅医院喺边？",
+    "mandarin": "最近的医院在哪里？",
+    "note": "nearest = 最近的。"
+  },
+  {
+    "id": "emergencies-006",
+    "category": "emergencies",
+    "english": "Can you speak more slowly, please?",
+    "cantonese": "可唔可以讲慢啲？",
+    "mandarin": "可以说慢一点吗？",
+    "note": "听不懂时救命句。"
+  },
+  {
+    "id": "emergencies-007",
+    "category": "emergencies",
+    "english": "I don't understand.",
+    "cantonese": "我唔明。",
+    "mandarin": "我不明白。",
+    "note": "配合上一句一起用。"
+  },
+  {
+    "id": "emergencies-008",
+    "category": "emergencies",
+    "english": "My phone is out of battery.",
+    "cantonese": "我部电话冇电喇。",
+    "mandarin": "我手机没电了。",
+    "note": "out of battery = 没电。"
+  }
+]
