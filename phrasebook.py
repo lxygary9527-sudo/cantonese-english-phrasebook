@@ -11,6 +11,7 @@ Examples:
     python3 phrasebook.py daily --count 5
     python3 phrasebook.py quiz --count 5
     python3 phrasebook.py export-anki --output cards.tsv
+    python3 phrasebook.py audio --category bank --output-dir audio
 """
 
 from __future__ import annotations
@@ -19,6 +20,8 @@ import argparse
 import datetime
 import json
 import random
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -90,6 +93,32 @@ def export_anki(phrases: list[dict], output: Path) -> int:
     return len(lines)
 
 
+def generate_audio(
+    phrases: list[dict],
+    output_dir: Path,
+    voice: str = "en-US-AriaNeural",
+    runner=subprocess.run,
+) -> int:
+    """Generate one MP3 per phrase with the optional edge-tts CLI.
+
+    edge-tts is an optional dependency (``pip install edge-tts``); the rest
+    of the tool stays dependency-free. Returns the number of files written.
+    """
+    output_dir.mkdir(parents=True, exist_ok=True)
+    for phrase in phrases:
+        target = output_dir / f"{phrase['id']}.mp3"
+        runner(
+            [
+                "edge-tts",
+                "--voice", voice,
+                "--text", phrase["english"],
+                "--write-media", str(target),
+            ],
+            check=True,
+        )
+    return len(phrases)
+
+
 def run_quiz(phrases: list[dict], count: int, input_fn=input, print_fn=print) -> int:
     """Simple recall quiz: show the Chinese, ask the learner to say the English.
 
@@ -130,6 +159,13 @@ def main(argv: list[str] | None = None) -> int:
     export_parser.add_argument("--output", default="cards.tsv")
     export_parser.add_argument("--category", help="Only export this category")
 
+    audio_parser = sub.add_parser(
+        "audio", help="Generate pronunciation MP3s (needs optional edge-tts)"
+    )
+    audio_parser.add_argument("--output-dir", default="audio")
+    audio_parser.add_argument("--category", help="Only generate this category")
+    audio_parser.add_argument("--voice", default="en-US-AriaNeural")
+
     args = parser.parse_args(argv)
     phrases = load_phrases()
 
@@ -163,6 +199,20 @@ def main(argv: list[str] | None = None) -> int:
         selected = filter_category(phrases, args.category) if args.category else phrases
         count = export_anki(selected, Path(args.output))
         print(f"Exported {count} cards to {args.output}")
+    elif args.command == "audio":
+        if shutil.which("edge-tts") is None:
+            print(
+                "edge-tts not found. Install the optional dependency first: "
+                "pip install edge-tts",
+                file=sys.stderr,
+            )
+            return 1
+        selected = filter_category(phrases, args.category) if args.category else phrases
+        if not selected:
+            print(f"No phrases found for category: {args.category}", file=sys.stderr)
+            return 1
+        count = generate_audio(selected, Path(args.output_dir), voice=args.voice)
+        print(f"Generated {count} audio files in {args.output_dir}")
     return 0
 
 

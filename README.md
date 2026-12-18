@@ -5,7 +5,7 @@ speakers who want to speak everyday English with confidence — in Hong Kong,
 Macau, and while travelling.
 
 > 粤语使用者日常英语口语练习工具：咖啡店、交通、酒店、机场、购物、
-> 问路、餐厅、紧急情况，8 个场景、64 句高频短句，每句都有粤语、
+> 问路、餐厅、紧急情况、银行，9 个场景、72 句高频短句，每句都有粤语、
 > 普通话对照和用法提示。
 
 ## Why this exists
@@ -18,14 +18,16 @@ short usage note, and provides simple tools to practise a few sentences a day.
 
 ## Features
 
-- 64 everyday phrases across 8 categories (coffee shop, transport, hotel,
-  airport, shopping, directions, dining, emergencies)
+- 72 everyday phrases across 9 categories (coffee shop, transport, hotel,
+  airport, shopping, directions, dining, emergencies, bank)
 - Browse by category or search in English, Cantonese, or Mandarin
 - A deterministic "daily set" — the same five phrases all day, a new set
   tomorrow — designed for a 15-minute daily routine
 - A recall quiz: see the Chinese, say the English out loud, then check
 - Export to Anki (tab-separated) for spaced-repetition review
-- No dependencies: Python 3.10+ standard library only
+- Optional pronunciation audio: generate an MP3 per phrase with edge-tts
+- No required dependencies: Python 3.10+ standard library only
+  (audio generation uses the optional `edge-tts` package)
 
 ## Quick start
 
@@ -39,6 +41,9 @@ python3 phrasebook.py search boarding
 python3 phrasebook.py daily --count 5
 python3 phrasebook.py quiz --count 5
 python3 phrasebook.py export-anki --output cards.tsv
+
+# Optional: pronunciation MP3s (pip install edge-tts first)
+python3 phrasebook.py audio --category bank --output-dir audio
 ```
 
 Example output:
@@ -60,8 +65,8 @@ especially corrections to the Cantonese — are welcome; see
 
 ## Roadmap
 
-- [ ] Audio pronunciation for every phrase (text-to-speech generation script)
-- [ ] More categories: workplace, healthcare, banking, phone calls
+- [x] Audio pronunciation for every phrase (text-to-speech generation script)
+- [ ] More categories: workplace, healthcare, phone calls
 - [ ] Jyutping romanisation for the Cantonese column
 - [ ] A simple web version for phone practice
 - [ ] Mistake book: phrases you miss in the quiz come back the next day
