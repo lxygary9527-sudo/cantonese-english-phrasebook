@@ -21,7 +21,7 @@ class PhrasebookTest(unittest.TestCase):
 
     def test_categories_present(self):
         cats = phrasebook.categories(self.phrases)
-        for expected in ("coffee-shop", "airport", "hotel", "emergencies"):
+        for expected in ("coffee-shop", "airport", "hotel", "emergencies", "bank"):
             self.assertIn(expected, cats)
 
     def test_filter_category(self):
@@ -49,6 +49,26 @@ class PhrasebookTest(unittest.TestCase):
             self.assertEqual(count, len(self.phrases))
             self.assertEqual(len(lines), len(self.phrases))
             self.assertTrue(all(line.count("\t") == 2 for line in lines))
+
+    def test_bank_category_has_eight_phrases(self):
+        self.assertEqual(len(phrasebook.filter_category(self.phrases, "bank")), 8)
+        self.assertEqual(len(self.phrases), 72)
+        self.assertEqual(len(phrasebook.categories(self.phrases)), 9)
+
+    def test_generate_audio_calls_edge_tts_per_phrase(self):
+        calls = []
+
+        def fake_runner(cmd, check):
+            calls.append(cmd)
+
+        bank = phrasebook.filter_category(self.phrases, "bank")
+        with tempfile.TemporaryDirectory() as tmp:
+            count = phrasebook.generate_audio(bank, Path(tmp) / "audio", runner=fake_runner)
+        self.assertEqual(count, 8)
+        self.assertEqual(len(calls), 8)
+        self.assertTrue(all(cmd[0] == "edge-tts" for cmd in calls))
+        self.assertIn("I'd like to open an account.", calls[0])
+        self.assertTrue(calls[0][-1].endswith("bank-001.mp3"))
 
     def test_quiz_counts_known(self):
         answers = iter(["", "y", "", "n"])
