@@ -510,5 +510,69 @@
     "cantonese": "我部电话冇电喇。",
     "mandarin": "我手机没电了。",
     "note": "out of battery = 没电。"
+  },
+  {
+    "id": "bank-001",
+    "category": "bank",
+    "english": "I'd like to open an account.",
+    "cantonese": "我想开个户口。",
+    "mandarin": "我想开一个账户。",
+    "note": "I'd like to ... 是礼貌说法，比 I want 更客气。"
+  },
+  {
+    "id": "bank-002",
+    "category": "bank",
+    "english": "Can I exchange some money here?",
+    "cantonese": "呢度可唔可以唱钱？",
+    "mandarin": "这里可以换钱吗？",
+    "note": "exchange money = 兑换货币；唱钱是广东话说法。"
+  },
+  {
+    "id": "bank-003",
+    "category": "bank",
+    "english": "What's the exchange rate today?",
+    "cantonese": "今日汇率系几多？",
+    "mandarin": "今天的汇率是多少？",
+    "note": "exchange rate = 汇率。"
+  },
+  {
+    "id": "bank-004",
+    "category": "bank",
+    "english": "I need to withdraw some cash.",
+    "cantonese": "我要攞啲现金。",
+    "mandarin": "我要取一些现金。",
+    "note": "withdraw = 取款；deposit = 存款。"
+  },
+  {
+    "id": "bank-005",
+    "category": "bank",
+    "english": "The ATM swallowed my card.",
+    "cantonese": "部柜员机食咗我张卡。",
+    "mandarin": "自动取款机把我的卡吞了。",
+    "note": "swallow = 吞；ATM 食卡就用这句。"
+  },
+  {
+    "id": "bank-006",
+    "category": "bank",
+    "english": "Can I update my phone number?",
+    "cantonese": "可唔可以改我个预留电话？",
+    "mandarin": "可以改我的预留手机号吗？",
+    "note": "update = 更新；改预留电话就用这句。"
+  },
+  {
+    "id": "bank-007",
+    "category": "bank",
+    "english": "Is there a service fee?",
+    "cantonese": "要唔要收手续费？",
+    "mandarin": "要收手续费吗？",
+    "note": "service fee = 手续费/服务费。"
+  },
+  {
+    "id": "bank-008",
+    "category": "bank",
+    "english": "Please print a receipt for me.",
+    "cantonese": "唔该帮我印张收据。",
+    "mandarin": "请帮我打印一张收据。",
+    "note": "receipt = 收据；print a receipt 打印收据。"
   }
 ]
