@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- New categories: Christmas and New Year (8 phrases each) — 88 phrases
+  across 11 categories, synced from the mobile phrasebook.
+
 ## 0.2.0 — 2026-12-18
 
 - New category: bank (8 phrases) — 72 phrases across 9 categories.

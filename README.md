@@ -5,7 +5,7 @@ speakers who want to speak everyday English with confidence — in Hong Kong,
 Macau, and while travelling.
 
 > 粤语使用者日常英语口语练习工具：咖啡店、交通、酒店、机场、购物、
-> 问路、餐厅、紧急情况、银行，9 个场景、72 句高频短句，每句都有粤语、
+> 问路、餐厅、紧急情况、银行、圣诞、新年，11 个场景、88 句高频短句，每句都有粤语、
 > 普通话对照和用法提示。
 
 ## Why this exists
@@ -18,8 +18,9 @@ short usage note, and provides simple tools to practise a few sentences a day.
 
 ## Features
 
-- 72 everyday phrases across 9 categories (coffee shop, transport, hotel,
-  airport, shopping, directions, dining, emergencies, bank)
+- 88 everyday phrases across 11 categories (coffee shop, transport, hotel,
+  airport, shopping, directions, dining, emergencies, bank, Christmas,
+  New Year)
 - Browse by category or search in English, Cantonese, or Mandarin
 - A deterministic "daily set" — the same five phrases all day, a new set
   tomorrow — designed for a 15-minute daily routine
