@@ -52,8 +52,12 @@ class PhrasebookTest(unittest.TestCase):
 
     def test_bank_category_has_eight_phrases(self):
         self.assertEqual(len(phrasebook.filter_category(self.phrases, "bank")), 8)
-        self.assertEqual(len(self.phrases), 72)
-        self.assertEqual(len(phrasebook.categories(self.phrases)), 9)
+        self.assertEqual(len(self.phrases), 88)
+        self.assertEqual(len(phrasebook.categories(self.phrases)), 11)
+
+    def test_holiday_categories_have_eight_phrases_each(self):
+        self.assertEqual(len(phrasebook.filter_category(self.phrases, "christmas")), 8)
+        self.assertEqual(len(phrasebook.filter_category(self.phrases, "new-year")), 8)
 
     def test_generate_audio_calls_edge_tts_per_phrase(self):
         calls = []
