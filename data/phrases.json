@@ -574,5 +574,133 @@
     "cantonese": "唔该帮我印张收据。",
     "mandarin": "请帮我打印一张收据。",
     "note": "receipt = 收据；print a receipt 打印收据。"
+  },
+  {
+    "id": "christmas-001",
+    "category": "christmas",
+    "english": "Merry Christmas!",
+    "cantonese": "圣诞快乐！",
+    "mandarin": "圣诞快乐！",
+    "note": "最常用圣诞祝福；Merry 比 Happy 更地道。"
+  },
+  {
+    "id": "christmas-002",
+    "category": "christmas",
+    "english": "Happy Christmas Eve!",
+    "cantonese": "平安夜快乐！",
+    "mandarin": "平安夜快乐！",
+    "note": "Christmas Eve = 平安夜（12月24日）。"
+  },
+  {
+    "id": "christmas-003",
+    "category": "christmas",
+    "english": "Are you open on Christmas Day?",
+    "cantonese": "圣诞节你哋开唔开门？",
+    "mandarin": "圣诞节你们开门吗？",
+    "note": "Christmas Day = 12月25日；问店铺假期营业。"
+  },
+  {
+    "id": "christmas-004",
+    "category": "christmas",
+    "english": "Can you gift-wrap this, please?",
+    "cantonese": "唔该，可唔可以帮我包成礼物？",
+    "mandarin": "请问可以帮我包装成礼物吗？",
+    "note": "gift-wrap = 礼品包装（动词）。"
+  },
+  {
+    "id": "christmas-005",
+    "category": "christmas",
+    "english": "I'm looking for a Christmas gift.",
+    "cantonese": "我想揾份圣诞礼物。",
+    "mandarin": "我想找一份圣诞礼物。",
+    "note": "I'm looking for... = 我在找……，购物万能句。"
+  },
+  {
+    "id": "christmas-006",
+    "category": "christmas",
+    "english": "The Christmas lights are beautiful.",
+    "cantonese": "啲圣诞灯饰好靓。",
+    "mandarin": "圣诞灯饰真漂亮。",
+    "note": "lights 在这里指灯饰/彩灯。"
+  },
+  {
+    "id": "christmas-007",
+    "category": "christmas",
+    "english": "Let's take a photo by the Christmas tree.",
+    "cantonese": "我哋喺圣诞树旁边影张相啦。",
+    "mandarin": "我们在圣诞树旁拍张照吧。",
+    "note": "by = 在……旁边；take a photo 拍照。"
+  },
+  {
+    "id": "christmas-008",
+    "category": "christmas",
+    "english": "Have a wonderful holiday!",
+    "cantonese": "祝你假期愉快！",
+    "mandarin": "祝你假期愉快！",
+    "note": "holiday 在英式英语指假期；美式多用 vacation。"
+  },
+  {
+    "id": "new-year-001",
+    "category": "new-year",
+    "english": "Happy New Year!",
+    "cantonese": "新年快乐！",
+    "mandarin": "新年快乐！",
+    "note": "最常用新年祝福。"
+  },
+  {
+    "id": "new-year-002",
+    "category": "new-year",
+    "english": "What are your plans for New Year's Eve?",
+    "cantonese": "除夕你有咩计划？",
+    "mandarin": "跨年夜你有什么计划？",
+    "note": "New Year's Eve = 12月31日跨年夜；plans 计划。"
+  },
+  {
+    "id": "new-year-003",
+    "category": "new-year",
+    "english": "Let's count down together.",
+    "cantonese": "我哋一齐倒数啦。",
+    "mandarin": "我们一起倒数吧。",
+    "note": "count down = 倒数。"
+  },
+  {
+    "id": "new-year-004",
+    "category": "new-year",
+    "english": "Three, two, one... Happy New Year!",
+    "cantonese": "三、二、一……新年快乐！",
+    "mandarin": "三、二、一……新年快乐！",
+    "note": "跨年倒数完即刻接祝福。"
+  },
+  {
+    "id": "new-year-005",
+    "category": "new-year",
+    "english": "Wishing you good health in the new year.",
+    "cantonese": "祝你新一年身体健康。",
+    "mandarin": "祝你新的一年身体健康。",
+    "note": "Wishing you... = 祝你……，贺卡常用开头。"
+  },
+  {
+    "id": "new-year-006",
+    "category": "new-year",
+    "english": "Any New Year's resolutions?",
+    "cantonese": "新一年有咩目标？",
+    "mandarin": "新年有什么目标吗？",
+    "note": "resolution = 新年决心/目标。"
+  },
+  {
+    "id": "new-year-007",
+    "category": "new-year",
+    "english": "See you next year!",
+    "cantonese": "出年见！",
+    "mandarin": "明年见！",
+    "note": "年末告别小玩笑，年底几天最啱用。"
+  },
+  {
+    "id": "new-year-008",
+    "category": "new-year",
+    "english": "Cheers to a fresh start!",
+    "cantonese": "为新开始干杯！",
+    "mandarin": "为新的开始干杯！",
+    "note": "Cheers to... = 为……干杯；fresh start 新开始。"
   }
 ]
